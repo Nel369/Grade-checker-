@@ -1,0 +1,15 @@
+# Grade Checker 🎓
+
+A simple Python program that checks exam marks and gives grades A to F.
+
+## How it works
+- User enters name and marks
+- Program checks marks from 0 to 100
+- It gives grade A, B, C, D or F
+
+## How to run
+1. Open the file Main.py
+2. Run it
+3. Enter your name and marks
+
+Made by Nelly ❤️
